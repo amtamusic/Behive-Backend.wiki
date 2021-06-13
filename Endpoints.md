@@ -21,11 +21,29 @@
   </tr>
  <tr>
     <td>LOCAL</td>
-    <td>GET</td>
-    <td>http://localhost:8080/user/get/{id}</td>
-    <td>id(User Id)</td>
-    <td>Content-Type:application/json</td>
+    <td>POST</td>
+    <td>http://localhost:8080/user/add</td>
     <td></td>
+    <td>Content-Type:application/json</td>
+    <td>User Object JSON</td>
+    <td>User Object JSON</td>
+  </tr>
+ <tr>
+    <td>LOCAL</td>
+    <td>PUT</td>
+    <td>http://localhost:8080/user/update</td>
+    <td></td>
+    <td>Content-Type:application/json</td>
+    <td>User Object JSON</td>
+    <td>User Object JSON</td>
+  </tr>
+ <tr>
+    <td>LOCAL</td>
+    <td>ELETT</td>
+    <td>http://localhost:8080/user/delete</td>
+    <td></td>
+    <td>Content-Type:application/json</td>
+    <td>User Object JSON</td>
     <td>User Object JSON</td>
   </tr>
 </table>
