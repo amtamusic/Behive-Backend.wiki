@@ -103,3 +103,13 @@ _https://www.oracle.com/java/technologies/javase-jdk11-downloads.html_
 The project will be built and all dependencies and plugins will be handled by Apache Maven
 
 _https://maven.apache.org/_
+
+***
+
+## **Logging**
+
+***
+
+Log4j will be used for setting up logs and writing them to a log file.
+
+https://logging.apache.org/log4j/2.x/
